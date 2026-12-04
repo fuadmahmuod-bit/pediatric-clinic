@@ -229,7 +229,8 @@ class _PatientVisitsScreenState extends State<PatientVisitsScreen> {
     doc.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a5,
-        textDirection: pw.textDirection: ui.TextDirection.rtl,
+        textDirection: pw.TextDirection.rtl,
+,
 ,
         theme: pw.ThemeData.withFont(base: arabicFont, bold: arabicBoldFont),
         build: (pw.Context context) {
@@ -275,7 +276,7 @@ class _PatientVisitsScreenState extends State<PatientVisitsScreen> {
   @override
   Widget build(BuildContext context) {
     return Directionality(
-      textDirection: TextDirection.rtl,
+      textDirection: ui.TextDirection.rtl,
       child: Scaffold(
         appBar: AppBar(
           title: Text('سجل: ${widget.patient.fullName}'),
