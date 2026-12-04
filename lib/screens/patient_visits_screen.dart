@@ -230,8 +230,6 @@ class _PatientVisitsScreenState extends State<PatientVisitsScreen> {
       pw.Page(
         pageFormat: PdfPageFormat.a5,
         textDirection: pw.TextDirection.rtl,
-,
-,
         theme: pw.ThemeData.withFont(base: arabicFont, bold: arabicBoldFont),
         build: (pw.Context context) {
           return pw.Column(
