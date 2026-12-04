@@ -279,7 +279,8 @@ class _HomeScreenState extends State<HomeScreen> {
             children: [
               CircleAvatar(
                 radius: 20,
-                backgroundImage: const AssetImage('٢٠٢٦١٢٠٣_١١٤١٢٣.jpg'),
+                backgroundImage: const backgroundImage: const AssetImage('assets/images/doctor_avatar.png'),
+,
                 onBackgroundImageError: (_, __) {},
               ),
               const SizedBox(width: 10),
