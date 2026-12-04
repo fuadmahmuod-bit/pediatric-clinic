@@ -24,4 +24,5 @@ dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - ١١٤١٢٣_٢٠٢٦١٢٠٣.jpg
+    - assets/images/doctor_avatar.png
+
