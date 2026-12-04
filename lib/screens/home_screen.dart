@@ -1,3 +1,4 @@
+import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import '../models/clinic_models.dart';
@@ -272,7 +273,7 @@ class _HomeScreenState extends State<HomeScreen> {
     }
 
     return Directionality(
-      textDirection: TextDirection.rtl,
+      textDirection: ui.TextDirection.rtl,
       child: Scaffold(
         appBar: AppBar(
           title: Row(
@@ -280,7 +281,6 @@ class _HomeScreenState extends State<HomeScreen> {
               CircleAvatar(
                 radius: 20,
                 backgroundImage: const AssetImage('assets/images/doctor_avatar.png'),
-,
                 onBackgroundImageError: (_, __) {},
               ),
               const SizedBox(width: 10),
