@@ -1,3 +1,4 @@
+import 'dart:ui' as ui;
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
@@ -228,7 +229,8 @@ class _PatientVisitsScreenState extends State<PatientVisitsScreen> {
     doc.addPage(
       pw.Page(
         pageFormat: PdfPageFormat.a5,
-        textDirection: pw.TextDirection.rtl,
+        textDirection: pw.textDirection: ui.TextDirection.rtl,
+,
         theme: pw.ThemeData.withFont(base: arabicFont, bold: arabicBoldFont),
         build: (pw.Context context) {
           return pw.Column(
